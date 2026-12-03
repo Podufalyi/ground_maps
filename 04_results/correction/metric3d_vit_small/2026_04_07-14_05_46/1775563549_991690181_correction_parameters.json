@@ -1,0 +1,36 @@
+{
+  "image_stem": "1775563549_991690181",
+  "sequence": "2026_04_07-14_05_46",
+  "source_nde": "metric3d_vit_small",
+  "reference": "SGBM",
+  "depth_unit": "meters",
+  "calibration_mask": "NDE valid AND positive SGBM disparity AND shared largest non-black ROI",
+  "roi": {
+    "method": "largest_nonblack_roi",
+    "row_start": 28,
+    "row_end_exclusive": 923,
+    "col_start": 86,
+    "col_end_exclusive": 1273
+  },
+  "fit": {
+    "method": "ordinary_least_squares",
+    "equation": "D_corrected = slope * D_NDE + intercept",
+    "slope": 1.1510062072752831,
+    "intercept": 0.5960360690026633,
+    "r_squared": 0.07164134324733629,
+    "calibration_mae_vs_sgbm_m": 0.5870146097094705,
+    "calibration_rmse_vs_sgbm_m": 3.763403528019269,
+    "calibration_median_ae_vs_sgbm_m": 0.3499504132333553,
+    "samples": 733058
+  },
+  "pixel_counts": {
+    "nde_valid": 1062365,
+    "sgbm_valid": 733058,
+    "calibration_pixels": 733058,
+    "corrected_valid": 1062365
+  },
+  "corrected_depth_range_m": [
+    1.4428116083145142,
+    5.987309455871582
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "sequence": "2026_04_07-14_05_46",
+  "model": "depth_anything_v2_vits",
+  "frames_evaluated": 10,
+  "maximum_allowed_frames": 20,
+  "first_timestamp": "1775563548_891492685",
+  "last_timestamp": "1775563550_791238427",
+  "pose_alignment_translation_median_m": 7.478510410063772e-06,
+  "pose_alignment_translation_max_m": 8.16910519559918e-06,
+  "pose_alignment_rotation_median_deg": 0.0,
+  "pose_alignment_rotation_max_deg": 0.0,
+  "mean_per_frame_metrics": {
+    "depth_anything_v2_vits_corrected": {
+      "map_gt_coverage": 0.8814549936669511,
+      "map_mae_m": 0.46933975652577303,
+      "map_rmse_m": 0.5342990780505887,
+      "map_median_abs_error_m": 0.4952905595302582,
+      "map_abs_rel": 0.15043424699157434,
+      "pointcloud_gt_coverage": 0.8814549936669511,
+      "pointcloud_depth_mae_m": 0.46933975652577303,
+      "pointcloud_depth_rmse_m": 0.5342990780505887,
+      "pointcloud_depth_median_abs_error_m": 0.4952905595302582,
+      "pointcloud_depth_abs_rel": 0.15043424699157434,
+      "pointcloud_local_3d_mae_m": 0.5854771277607171,
+      "pointcloud_local_3d_rmse_m": 0.6668164565299757,
+      "pointcloud_global_3d_mae_m": 0.5854779745774761,
+      "pointcloud_global_3d_rmse_m": 0.6668173627459153
+    },
+    "sgbm": {
+      "map_gt_coverage": 0.625271924478245,
+      "map_mae_m": 0.3493279421779506,
+      "map_rmse_m": 4.081900519111301,
+      "map_median_abs_error_m": 0.03642696142196655,
+      "map_abs_rel": 0.13318971646284883,
+      "pointcloud_gt_coverage": 0.6241725709459145,
+      "pointcloud_depth_mae_m": 0.21313007285929456,
+      "pointcloud_depth_rmse_m": 1.3946701363019425,
+      "pointcloud_depth_median_abs_error_m": 0.03629624843597412,
+      "pointcloud_depth_abs_rel": 0.07357141139017394,
+      "pointcloud_local_3d_mae_m": 0.2762054011756886,
+      "pointcloud_local_3d_rmse_m": 2.000860450084342,
+      "pointcloud_global_3d_mae_m": 0.2762057074732122,
+      "pointcloud_global_3d_rmse_m": 2.0008605034295113
+    }
+  },
+  "results_root": "C:\\Users\\Patrick_Inhibitor\\Downloads\\JKolecki\\Project\\04_results\\comparison\\2026_04_07-14_05_46"
+}

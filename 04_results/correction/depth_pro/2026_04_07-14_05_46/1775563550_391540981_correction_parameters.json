@@ -1,0 +1,36 @@
+{
+  "image_stem": "1775563550_391540981",
+  "sequence": "2026_04_07-14_05_46",
+  "source_nde": "depth_pro",
+  "reference": "SGBM",
+  "depth_unit": "meters",
+  "calibration_mask": "NDE valid AND positive SGBM disparity AND shared largest non-black ROI",
+  "roi": {
+    "method": "largest_nonblack_roi",
+    "row_start": 28,
+    "row_end_exclusive": 923,
+    "col_start": 86,
+    "col_end_exclusive": 1273
+  },
+  "fit": {
+    "method": "ordinary_least_squares",
+    "equation": "D_corrected = slope * D_NDE + intercept",
+    "slope": 0.7272640854591259,
+    "intercept": 0.8788546235197895,
+    "r_squared": 0.07317150934488692,
+    "calibration_mae_vs_sgbm_m": 0.5661042638448067,
+    "calibration_rmse_vs_sgbm_m": 3.618739713943595,
+    "calibration_median_ae_vs_sgbm_m": 0.3240778464093834,
+    "samples": 732889
+  },
+  "pixel_counts": {
+    "nde_valid": 1062365,
+    "sgbm_valid": 732889,
+    "calibration_pixels": 732889,
+    "corrected_valid": 1062365
+  },
+  "corrected_depth_range_m": [
+    1.9600355625152588,
+    6.259303092956543
+  ]
+}
